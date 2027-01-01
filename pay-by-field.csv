@@ -1,15 +1,15 @@
 field,label,open_roles,distinct_rated_postings,median_usd_hr,p25_usd_hr,p75_usd_hr,p90_usd_hr,max_usd_hr
-law,Law,198,78,100,75,135,170,290
-finance,Finance & accounting,527,99,90,70,125,150,208
-medicine,Medicine & health,492,87,90,60,150,200,350
-other-expert,Other expertise,1355,263,85,50,115,150,385
-coding,Coding,534,112,85,60,115,150,200
-stem-math,Maths & STEM,416,65,85,55,110,135,300
-red-teaming,Red-teaming & safety,61,28,70,50,100,115,225
-writing,Writing,291,26,70,35,90,120,132
-agentic-rl,Agents & RL tasks,88,17,60,35,70,75,105
-data-labeling,Data annotation,294,46,35,25,60,80,385
-rlhf-eval,AI evaluation & rating,333,100,30,20,65,100,300
-audio-speech,Voice & audio,841,92,25,16,40,65,265
-robotics-data,Robot training,69,20,25,15,50,85,123
-multilingual,Languages & translation,890,81,20,11,35,50,100
+law,Law,214,84,120,85,145,175,290
+finance,Finance & accounting,333,86,105,75,140,160,208
+medicine,Medicine & health,489,116,95,65,130,180,435
+coding,Coding,445,90,90,65,125,155,200
+stem-math,Maths & STEM,377,49,90,60,105,135,300
+other-expert,Other expertise,1104,275,85,60,125,155,385
+writing,Writing,122,30,80,35,105,160,200
+red-teaming,Red-teaming & safety,38,16,65,50,95,150,225
+agentic-rl,Agents & RL tasks,79,16,60,35,105,130,185
+rlhf-eval,AI evaluation & rating,302,88,40,20,60,115,263
+data-labeling,Data annotation,242,38,35,25,60,70,385
+audio-speech,Voice & audio,734,75,25,15,40,60,125
+multilingual,Languages & translation,1055,100,20,11,35,60,130
+robotics-data,Robot training,96,29,20,14,65,125,165
